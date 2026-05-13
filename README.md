@@ -1,11 +1,46 @@
-<div align="center">
+# Pacundo's Authentic Filipino Restaurant
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+A premium, responsive landing page for an authentic Filipino restaurant built with React 19, Vite 6, and Tailwind CSS 4.
 
-  <h1>Built with AI Studio</h2>
+## Features
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+- **📱 Fully Responsive**: Optimized for desktop, tablet, and mobile devices.
+- **✨ Polished UX**: Smooth scrolling, entrance animations (using Motion), and floating mobile CTAs.
+- **🥘 Menu Showcase**: Featured dishes with pricing and descriptions.
+- **📅 Reservations**: Interactive booking form.
+- **🖼️ Gallery**: Masonry grid layout showcasing the restaurant's experience.
+- **🎨 Custom Theme**: Deep chocolate and gold palette reflecting the rich Filipino culinary heritage.
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+## Tech Stack
 
-</div>
+- **Framework**: [React 19](https://react.dev/)
+- **Build Tool**: [Vite 6](https://vitejs.dev/)
+- **Styling**: [Tailwind CSS 4](https://tailwindcss.com/)
+- **Animations**: [Motion](https://motion.dev/)
+- **Icons**: [Lucide React](https://lucide.dev/)
+
+## Getting Started
+
+1. Install dependencies:
+   ```bash
+   npm install
+   ```
+
+2. Start the development server:
+   ```bash
+   npm run dev
+   ```
+
+3. Build for production:
+   ```bash
+   npm run build
+   ```
+
+## Design Palette
+
+- Dark Chocolate: `#1A0A00`
+- Rich Orange: `#D4542A`
+- Golden Glow: `#F0A500`
+
+---
+*Created with ❤️ for Pacundo's.*
